@@ -1,0 +1,58 @@
+[
+    {
+        "id": "P101",
+        "name": "Laptop",
+        "weight": 5,
+        "priority": 95,
+        "deadline": "2026-12-02",
+        "destination": "B"
+    },
+    {
+        "id": "P102",
+        "name": "Books",
+        "weight": 4,
+        "priority": 70,
+        "deadline": "2026-12-03",
+        "destination": "C"
+    },
+    {
+        "id": "P103",
+        "name": "Medicine Box",
+        "weight": 2,
+        "priority": 100,
+        "deadline": "2026-12-01",
+        "destination": "D"
+    },
+    {
+        "id": "P104",
+        "name": "Clothes",
+        "weight": 6,
+        "priority": 45,
+        "deadline": "2026-12-05",
+        "destination": "E"
+    },
+    {
+        "id": "P105",
+        "name": "Documents",
+        "weight": 1,
+        "priority": 90,
+        "deadline": "2026-12-01",
+        "destination": "C"
+    },
+    {
+        "id": "P106",
+        "name": "Kitchen Appliance",
+        "weight": 8,
+        "priority": 60,
+        "deadline": "2026-12-04",
+        "destination": "F"
+    },
+    {
+        "id": "P107",
+        "name": "Gift Package",
+        "weight": 3,
+        "priority": 80,
+        "deadline": "2026-12-02",
+        "destination": "E"
+    }
+]
